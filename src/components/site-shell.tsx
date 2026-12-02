@@ -62,6 +62,14 @@ export function SiteFooter() {
         <p>© 2026 {brand}. All rights reserved.</p>
         <div className="flex gap-5"><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/contact">Contact</Link></div>
       </div>
+      <div className="p1-trust-block mx-auto mt-4 max-w-6xl px-5 text-sm leading-6 text-cool">
+        <div><strong>Hours:</strong> Mon–Fri 7:00 AM–6:00 PM, Sat 8:00 AM–2:00 PM</div>
+        <div>
+          <a href="https://www2.tceq.texas.gov/lic_dpa/index.cfm?fuseaction=licall.showdetail&rid=467022792003184" rel="noopener noreferrer" target="_blank">
+            Texas Licensed Irrigator — TCEQ License #LI0006529
+          </a>
+        </div>
+      </div>
     </footer>
   )
 }
