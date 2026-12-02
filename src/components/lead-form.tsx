@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from "react"
 import { submitLead } from "@/lib/lead.functions"
 
-const field = "mt-1.5 w-full rounded-xl bg-background px-3.5 py-3 text-sm text-foreground ring-1 ring-line outline-none transition focus:ring-2 focus:ring-primary"
+const field = "mt-1.5 w-full rounded-[12px] bg-background px-3.5 py-3 text-sm text-foreground ring-1 ring-line outline-none transition focus:ring-2 focus:ring-primary"
 
 export function LeadForm() {
   const [busy, setBusy] = useState(false)

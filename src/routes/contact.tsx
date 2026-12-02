@@ -10,19 +10,19 @@ function ContactPage() {
   return (
     <>
       <PageHero eyebrow="Request sprinkler service" title="Tell us what your sprinkler system is doing" intro="Call (855) 695-1000, or send the request form with the neighborhood, the affected zone, whether water is actively leaking, and any controller message you can see." />
-      <section className="mx-auto mt-12 grid max-w-6xl gap-8 px-5 lg:grid-cols-[.8fr_1.2fr]">
-        <div className="grid gap-3">
-          <div className="rounded-xl bg-card p-5 ring-1 ring-line">
+      <section className="mx-auto mt-12 grid max-w-6xl items-start gap-8 px-5 lg:grid-cols-[.8fr_1.2fr]">
+        <div className="grid content-start gap-3 self-start">
+          <div className="rounded-[20px] bg-card p-5 ring-1 ring-line">
             <Phone size={19} className="text-primary" />
             <p className="mt-3 font-display text-sm font-bold">Phone</p>
             <a href={phoneHref} className="mt-1 inline-block text-sm font-semibold text-primary">{phoneDisplay}</a>
           </div>
-          <div className="rounded-xl bg-card p-5 ring-1 ring-line">
+          <div className="rounded-[20px] bg-card p-5 ring-1 ring-line">
             <Clock3 size={19} className="text-primary" />
             <p className="mt-3 font-display text-sm font-bold">Hours</p>
             <p className="mt-1 text-sm text-cool">Call {phoneDisplay} to set a time. A standing public schedule is not listed for Abilene.</p>
           </div>
-          <div className="rounded-xl bg-card p-5 ring-1 ring-line">
+          <div className="rounded-[20px] bg-card p-5 ring-1 ring-line">
             <MapPin size={19} className="text-primary" />
             <p className="mt-3 font-display text-sm font-bold">Primary area</p>
             <p className="mt-1 text-sm text-cool">Abilene, Texas, Taylor County. A street address is not published on this page.</p>
@@ -30,7 +30,7 @@ function ContactPage() {
         </div>
         <div className="grid gap-8">
           <LeadForm />
-        <div className="rounded-xl bg-card p-6 ring-1 ring-line md:p-8">
+        <div className="rounded-[20px] bg-card p-6 ring-1 ring-line md:p-8">
           <h2 className="font-display text-2xl font-bold">What to have ready</h2>
           <p className="mt-3 text-sm leading-6 text-cool">These details make the first call useful. Send the request form above or call, and the appointment is confirmed before any work begins.</p>
           <ol className="mt-6 grid gap-4 text-sm text-cool">
@@ -41,7 +41,7 @@ function ContactPage() {
             <li><strong className="text-foreground">5. Photos:</strong> controller display, valve box, or visible leak if it is safe to photograph.</li>
           </ol>
           <div className="mt-7 flex flex-wrap gap-3">
-            <a href={phoneHref} className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Call {phoneDisplay}</a>
+            <a href={phoneHref} className="rounded-[14px] bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Call {phoneDisplay}</a>
           </div>
         </div>
         </div>
