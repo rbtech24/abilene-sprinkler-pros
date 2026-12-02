@@ -111,17 +111,32 @@ function RootShell({ children }: { children: ReactNode }) {
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "HomeAndConstructionBusiness",
+              "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
               name: "Abilene Sprinkler Repair",
-              url: "https://abilenesprinklerrepair.com",
-              telephone: "+1-855-695-1000",
-              email: "admin@mrsprinklerrepair.com",
+              url: "https://abilenesprinklerrepair.com/",
+              telephone: "+18556951000",
               areaServed: ["Abilene", "Buffalo Gap", "Tye", "Merkel", "Clyde", "Hawley", "Potosi", "Impact"],
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "Abilene",
                 addressRegion: "TX",
                 addressCountry: "US",
+              },
+              openingHours: [
+                "Monday,Tuesday,Wednesday,Thursday,Friday 07:00-18:00",
+                "Saturday 08:00-14:00",
+              ],
+              identifier: {
+                "@type": "PropertyValue",
+                name: "TCEQ Landscape Irrigator License",
+                value: "LI0006529",
+                url: "https://www2.tceq.texas.gov/lic_dpa/index.cfm?fuseaction=licall.showdetail&rid=467022792003184",
+              },
+              hasCredential: {
+                "@type": "EducationalOccupationalCredential",
+                name: "Texas Licensed Irrigator — TCEQ License #LI0006529",
+                url: "https://www2.tceq.texas.gov/lic_dpa/index.cfm?fuseaction=licall.showdetail&rid=467022792003184",
+                credentialCategory: "license",
               },
             }),
           }}
