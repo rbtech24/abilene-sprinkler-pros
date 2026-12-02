@@ -12,7 +12,7 @@ export const brand = "Abilene Sprinkler Repair"
 export const domain = "abilenesprinklerrepair.com"
 export const phoneDisplay = "(855) 695-1000"
 export const phoneHref = "tel:+18556951000"
-export const requestServiceUrl = "https://mrsprinklerrepair.com/request-service/"
+export const requestServiceUrl = "/contact"
 
 export const services: Service[] = [
   {
