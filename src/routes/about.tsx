@@ -14,7 +14,7 @@ function AboutPage() {
         <div>
           <h2 className="font-display text-2xl font-bold">Repair the cause, then verify the result</h2>
           <p className="mt-4 text-[15px] leading-7 text-cool">The work starts with what the system is doing: where water appears, which zones respond, how pressure changes, and whether the controller and valves communicate. That keeps the repair tied to evidence instead of a guess from the first brown spot.</p>
-          <p className="mt-4 text-[15px] leading-7 text-cool">Calls for this site are answered at {phoneDisplay}, the published Mr. Sprinkler Repair line. Abilene yards deal with semi-arid heat, wind, Bermuda, and caliche and clay soils, so a Gulf Coast watering schedule is the wrong starting point. A street address, a fixed public schedule, and a license number are not printed here. Call and those details are confirmed when the visit is scheduled.</p>
+          <p className="mt-4 text-[15px] leading-7 text-cool">Calls for this site are answered at {phoneDisplay}. Abilene yards deal with semi-arid heat, wind, Bermuda, and caliche and clay soils, so a Gulf Coast watering schedule is the wrong starting point. We are open Mon–Fri 7am–6pm and Sat 8am–2pm, and our irrigators hold Texas TCEQ license #LI0006529.</p>
           <a href={phoneHref} className="mt-6 inline-flex rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Call {phoneDisplay}</a>
           <a href={requestServiceUrl} className="ml-3 inline-flex rounded-full bg-glass px-5 py-3 text-sm font-semibold ring-1 ring-line">Request service</a>
         </div>

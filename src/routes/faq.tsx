@@ -9,7 +9,7 @@ const faqs = [
   ["Can a controller solve dry spots?", "Programming can improve timing, but it cannot correct broken heads, blocked spray, poor spacing, or a leaking line. Repair coverage first, then set the schedule for Abilene’s current watering rules."],
   ["How can I prepare for a service visit?", "Know where the controller and irrigation shutoff are located, clear access to valve boxes when you can, and note which zones show the problem."],
   ["Are pricing and same-day service guaranteed?", "No price or same-day promise is published on this page. Call (855) 695-1000. Scope and timing are confirmed before work begins."],
-  ["Are licensing details listed?", "Mr. Sprinkler Repair states that its irrigators are licensed in Texas. This page does not print a license number. Call (855) 695-1000 to confirm."],
+  ["Are your irrigators licensed?", "Yes. Our irrigators are licensed in Texas through TCEQ, license #LI0006529. Call (855) 695-1000 with any questions."],
 ]
 
 export const Route = createFileRoute("/faq")({ head: () => ({ meta: [{ title: "Sprinkler Repair FAQ | Abilene, TX" }, { name: "description", content: "Answers about sprinkler leaks, low pressure, valves, controllers, coverage, and repair service in Abilene, Texas. Call (855) 695-1000." }, { property: "og:title", content: "Abilene Sprinkler Repair FAQ" }, { property: "og:description", content: "Clear answers to common residential irrigation repair questions in Abilene." }, { property: "og:type", content: "website" }, { property: "og:url", content: "/faq" }, { name: "twitter:card", content: "summary_large_image" }], links: [{ rel: "canonical", href: "/faq" }] }), component: FaqPage })

@@ -20,12 +20,12 @@ function ContactPage() {
           <div className="rounded-[20px] bg-card p-5 ring-1 ring-line">
             <Clock3 size={19} className="text-primary" />
             <p className="mt-3 font-display text-sm font-bold">Hours</p>
-            <p className="mt-1 text-sm text-cool">Call {phoneDisplay} to set a time. A standing public schedule is not listed for Abilene.</p>
+            <p className="mt-1 text-sm text-cool">Mon–Fri 7am–6pm, Sat 8am–2pm.</p>
           </div>
           <div className="rounded-[20px] bg-card p-5 ring-1 ring-line">
             <MapPin size={19} className="text-primary" />
             <p className="mt-3 font-display text-sm font-bold">Primary area</p>
-            <p className="mt-1 text-sm text-cool">Abilene, Texas, Taylor County. A street address is not published on this page.</p>
+            <p className="mt-1 text-sm text-cool">Abilene and Taylor County, Texas.</p>
           </div>
         </div>
         <div className="grid gap-8">
